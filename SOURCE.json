@@ -2,21 +2,22 @@
   "schema": "qrscan-obsidian-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "5229aab8edf8e38bec396152fe116d3a5939a30e"
+    "revision": "b7889e8f3c7c38d34643dba8570932c22f887bfe"
   },
   "files": {
-    ".github/workflows/release.yml": "e5049277b9ef244c1e9a0ff59e315bc05a2b8df790cf964953950ead281b1ad5",
+    ".github/workflows/release.yml": "89ee8893802d30a8519aa1bd8d2899512b261765bf8046be394942bdb78fc024",
     ".github/workflows/test.yml": "896e2b359b4b49df49634eea3645cc58478c53b56a82b941ed4bcc09a10ccbfc",
     ".gitignore": "35657a1926abe79ee4b962d7c23f83edb9b9742bc02d2bc2620eefb4c9fbecc9",
     "ENGINE-LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
     "ENGINE-LICENSE-APACHE-2.0": "865b180617725f20be71aa305e82efaa8e56b3c6936d68089bc63cf91cb23087",
-    "ENGINE-THIRD-PARTY.md": "542c2d99262bf4215de4de3d7e1a6e8b065b934b61ccb650dd82d2c4f96a71ab",
+    "ENGINE-NOTICE": "39e8aa37c1e1c88876437d0ac3aeb3e9b8e566f115edb73c344529242a7a6222",
+    "ENGINE-THIRD-PARTY.md": "131e194e4eb24521b45002b9e61d0097b05578aa07189d0d8a4547c214a7dcaf",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "302211184cd68091193a6049bd39eb309b4db25eef9ed056e9559609cafd5f40",
-    "manifest.json": "0f59b6db85d1ea744241b9e88da641da0f8b9471ead385d82727d706d9c55ea7",
-    "package-lock.json": "4b5838710fc6c48d6bed72fde511b3432109f6ce52012d611a015eca651fb507",
-    "package.json": "a24f5fc9bec7b3e6a47987fa17d83be124f59f404233a6ce7e8bd09d44c52b7b",
-    "scripts/build.mjs": "a08669b95fb4062ffcbcd82987078f12868c56fbb2d0436aa0dbedc853bc6b41",
+    "README.md": "b3b0496f31a4cb4c0fa316258e96e8e8b6dbb196b8b34dd27a24b797af90b16c",
+    "manifest.json": "f10a92510ae9932905b2937642b5b68a8d6d86a1da09272a2255e193c72fb113",
+    "package-lock.json": "d44c9ca56aee62863a1e67e6ab51ac45e05845b1945b0e3cbf330df4afb55068",
+    "package.json": "589f8b445979670d0868798f43564d9c935616b9748ae120fc3c2ccfd3ba0560",
+    "scripts/build.mjs": "48bff7004fbacf26c46b452d8176cc49024abd567bfff8745b23aa017f61a411",
     "src/format.ts": "a76ad5f5b5c10afd54a8e1e3cfe5d7042ab4c74c77a91cc6db76549cedbe2bf2",
     "src/images.ts": "57b24f0ee3a6699ce4551121ab2c2f675651bf29fb85af8311fc5d426eb332fb",
     "src/main.ts": "92bdc5a554a9f35f38ae2aa6cee1858f7778022bf33ed8ec0c436a7c40fa06f3",
@@ -31,8 +32,8 @@
     "test/helpers.mjs": "1b3771097b38bdd1e7039b689b6cc6295a1a4da09d43f24f65f6e8763bcc1e69",
     "test/obsidian-mock.mjs": "79a13f073a7621efbfe466f24412e2a15490664cb284e364725160479e5345eb",
     "test/plugin.test.mjs": "f6874c40d07a4e0148940f197a549537e9cea40e7be8e7ec4c9510383089fb02",
-    "test/release.test.mjs": "0aa9f1440e32398c2bdf7a0175ac7819fd9269b52ae32c5547f22f5aa0a002f1",
+    "test/release.test.mjs": "096341c7a6b9faca6238d2b22c5a1f247c7c0263a55db15658cb88888871e832",
     "tsconfig.json": "60fa3f53369435f9242133944766bac04e6ca4a8ea7e3f31d5af3ebb36722a62",
-    "versions.json": "cd0b6a85cff5216e2a32ff850a164750d7a4c785c23be35772666217b6324716"
+    "versions.json": "ba8119658db131b0a24062d73f6704899dbe439dec56978ecdcc9a230ae82bbf"
   }
 }
