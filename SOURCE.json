@@ -2,7 +2,7 @@
   "schema": "qrscan-obsidian-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "140f07c698f8cfb57ccdafc3a2b890e6ff6ad0f8"
+    "revision": "512f6bd27aadf30a32eea1ec3e1f4d78ac7cc717"
   },
   "files": {
     ".github/workflows/release.yml": "89ee8893802d30a8519aa1bd8d2899512b261765bf8046be394942bdb78fc024",
@@ -13,11 +13,12 @@
     "ENGINE-NOTICE": "39e8aa37c1e1c88876437d0ac3aeb3e9b8e566f115edb73c344529242a7a6222",
     "ENGINE-THIRD-PARTY.md": "131e194e4eb24521b45002b9e61d0097b05578aa07189d0d8a4547c214a7dcaf",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "e22f263f11c5cc17044bcbd31c07dc8f8120db03f2dc5ca3b5e3c34225b0bf1a",
-    "manifest.json": "7236b90919989a23072e3ff4b2ea98b024c388457cf8afeaac07af067ad7e469",
-    "media/scan-in-a-note.gif": "80c11a30b70d46a15af0b4d8d6a9b12890ae5037d4f9ab046e593e14ca5453a5",
-    "package-lock.json": "99db972e6417081d8054bef5f54dfee6b0fd35cf324f4ad62a5dcaeefe5a0bea",
-    "package.json": "f9edeb9ce64a4870303c23e30f9bfbcf4fc9e4e9555ffaa6fcbe4f81321d3c17",
+    "README.md": "41edf0ece5796ded20a1527099507faca4004c9ad5d436d4a3c74bf47eca261c",
+    "manifest.json": "66819740546675cca497432dfbcb12a85053a8d3a3c66e9c5eb97d22cc579577",
+    "media/scan-in-a-note-light.gif": "334f61aa30289849ee5f9eb56929b08eb3820260565084409283ba418a1e5814",
+    "media/scan-in-a-note.gif": "7ee5955ba04d9fb857e5c22685f1e3ae3371f598d47438258dc9b2b3daa1d2e4",
+    "package-lock.json": "838c3733567a22789b956ac8b4aa12dfcac6ce628849ff08249859b1c5c0f988",
+    "package.json": "d4587a899ab8006044a5061ca39585ec7fd72276327eb4933c7dbe20d2344785",
     "scripts/build.mjs": "48bff7004fbacf26c46b452d8176cc49024abd567bfff8745b23aa017f61a411",
     "src/format.ts": "15a12a0064760b25d7b7dc6af04ce62d1baa16c2271a129e5b12f1a4164bb16b",
     "src/images.ts": "57b24f0ee3a6699ce4551121ab2c2f675651bf29fb85af8311fc5d426eb332fb",
@@ -32,9 +33,10 @@
     "test/format.test.mjs": "0cbef26c6450eb2bf1a27cd95d49b78e630d039f47cf8a3c9070c45c25745476",
     "test/helpers.mjs": "1b3771097b38bdd1e7039b689b6cc6295a1a4da09d43f24f65f6e8763bcc1e69",
     "test/obsidian-mock.mjs": "79a13f073a7621efbfe466f24412e2a15490664cb284e364725160479e5345eb",
+    "test/pictures.mjs": "8c190da02c022edcdcd54042021179551a7dca98ed68f9e244e0c856600e4034",
     "test/plugin.test.mjs": "f6874c40d07a4e0148940f197a549537e9cea40e7be8e7ec4c9510383089fb02",
     "test/release.test.mjs": "096341c7a6b9faca6238d2b22c5a1f247c7c0263a55db15658cb88888871e832",
     "tsconfig.json": "60fa3f53369435f9242133944766bac04e6ca4a8ea7e3f31d5af3ebb36722a62",
-    "versions.json": "869d7f60693c7b2a8d57c2e2792919ea0d7b4a6d25bdefedf22723623a26ae7b"
+    "versions.json": "a76153c474975a00409eba061d979ada0d3ec94c8b107948b49490d12172c60b"
   }
 }
