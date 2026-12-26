@@ -15,7 +15,7 @@ Scan the QR codes and barcodes in an image of your vault, then insert their exac
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/integrations/obsidian/media/scan-in-a-note-light.gif?v=334f61aa3028">
-    <img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/integrations/obsidian/media/scan-in-a-note.gif?v=7ee5955ba04d" alt="A QR code scanner in Obsidian, in four steps: a note about a concert with the photo of its poster, the command Scan an image in this note, the window that shows the text of the poster's QR code, https://qrcode-ai.com/qr-code-scanner, and the same text inserted into the note under From the poster" width="100%">
+    <img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/integrations/obsidian/media/scan-in-a-note.gif?v=7ee5955ba04d" alt="A QR code scanner in Obsidian, in four steps: a note about a concert with the picture of its poster, the command Scan an image in this note, the window that shows the text of the poster's QR code, https://qrcode-ai.com/qr-code-scanner, and the same text inserted into the note under From the poster" width="100%">
   </picture>
 </p>
 <!-- /qrcode-ai-readme-media:v1 -->
@@ -29,7 +29,7 @@ You can also start from its [page in the Obsidian directory](https://community.o
 
 ## Scan your first image
 
-1. Save [this photo of a parcel](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/parcel.jpg) in your vault and embed it in a note. Its label holds one QR code and one Code 128 barcode.
+1. Save [this sample picture of a parcel](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/parcel.jpg) in your vault and embed it in a note. Its label holds one QR code and one Code 128 barcode.
 2. Open the command palette and run **Scan an image in this note**.
 3. Read the codes in the window that opens, then choose **Insert into** the note, or **Copy**. Nothing is written before you choose.
 
@@ -162,7 +162,7 @@ To install your build, copy `main.js`, `manifest.json` and `styles.css` into `.o
 
 ## Licenses of what you install
 
-The plugin source is MIT, in [LICENSE](LICENSE). `main.js` also embeds the published engine `@qrcode-ai-com/qrcode-barcode-scanner-wasm` 0.14.2, licensed `MIT AND Apache-2.0`: MIT for its project-authored source, Apache-2.0 for the GS1 Barcode Syntax Dictionary it holds, the tables and checks generated or rewritten from it, and its reader parts derived from rxing. Its search for QR Code grids derives from rqrr and quirc, whose MIT and ISC notices are in `THIRD-PARTY.md`. The texts the engine package ships close `main.js` and sit beside it as [ENGINE-LICENSE](ENGINE-LICENSE), [ENGINE-LICENSE-APACHE-2.0](ENGINE-LICENSE-APACHE-2.0), [ENGINE-NOTICE](ENGINE-NOTICE) and [ENGINE-THIRD-PARTY.md](ENGINE-THIRD-PARTY.md). The source of that engine version is the tag [`v0.14.2`](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/v0.14.2) of the engine repository. Releases up to 1.0.2 embed engine 0.11.0, which keeps its AGPL-3.0-or-later license in those releases.
+The plugin source is MIT, in [LICENSE](LICENSE). `main.js` also embeds the published engine `@qrcode-ai-com/qrcode-barcode-scanner-wasm` 0.15.0, licensed `MIT AND Apache-2.0 AND ISC`: MIT for its project-authored source, Apache-2.0 for the GS1 Barcode Syntax Dictionary it holds, the tables and checks generated or rewritten from it, and its reader parts derived from rxing, ISC for its QR code search derived from quirc. That search also derives from rqrr, under MIT: the notices of both are in `THIRD-PARTY.md`. The texts the engine package ships close `main.js` and sit beside it as [ENGINE-LICENSE](ENGINE-LICENSE), [ENGINE-LICENSE-APACHE-2.0](ENGINE-LICENSE-APACHE-2.0), [ENGINE-NOTICE](ENGINE-NOTICE) and [ENGINE-THIRD-PARTY.md](ENGINE-THIRD-PARTY.md). The source of that engine version is the tag [`v0.15.0`](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/v0.15.0) of the engine repository. Releases up to 1.0.2 embed engine 0.11.0, which keeps its AGPL-3.0-or-later license in those releases.
 
 Maintained by **Thibaut Mélen & Nicolas Cella** for [QR Code AI](https://qrcode-ai.com/en-US), a product of **SuperNovae Studio**. The license of each component is stated in its own license files.
 
