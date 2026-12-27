@@ -2,7 +2,7 @@
   "schema": "qrscan-obsidian-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "86d77fb088d5658ec316c7c0e06f5ad9815f3954"
+    "revision": "163acb71621294628e4d41a5c397e60fbf741f93"
   },
   "files": {
     ".github/workflows/release.yml": "89ee8893802d30a8519aa1bd8d2899512b261765bf8046be394942bdb78fc024",
@@ -13,7 +13,7 @@
     "ENGINE-NOTICE": "39e8aa37c1e1c88876437d0ac3aeb3e9b8e566f115edb73c344529242a7a6222",
     "ENGINE-THIRD-PARTY.md": "800a43d7ad5ee1dda60375078c719198069477e4f276b4b389f3418d614b4050",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "bd60936fdfcb73233230efbea4e8f120399ffa8bbd6ce692b63cce77de3a052a",
+    "README.md": "64605770108113986fd1bf34ef831f25aa2baac8b81e788b6a49cfb621db713c",
     "manifest.json": "56522e76c418086f88ac9469fefd56e356987db42b09e10ff2733d3e7ed5a719",
     "media/scan-in-a-note-light.gif": "334f61aa30289849ee5f9eb56929b08eb3820260565084409283ba418a1e5814",
     "media/scan-in-a-note.gif": "7ee5955ba04d9fb857e5c22685f1e3ae3371f598d47438258dc9b2b3daa1d2e4",
