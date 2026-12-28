@@ -2,7 +2,7 @@
   "schema": "qrscan-obsidian-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "163acb71621294628e4d41a5c397e60fbf741f93"
+    "revision": "772178e2e4ff4c44162c36f06a2679b06589d509"
   },
   "files": {
     ".github/workflows/release.yml": "89ee8893802d30a8519aa1bd8d2899512b261765bf8046be394942bdb78fc024",
@@ -11,14 +11,14 @@
     "ENGINE-LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
     "ENGINE-LICENSE-APACHE-2.0": "865b180617725f20be71aa305e82efaa8e56b3c6936d68089bc63cf91cb23087",
     "ENGINE-NOTICE": "39e8aa37c1e1c88876437d0ac3aeb3e9b8e566f115edb73c344529242a7a6222",
-    "ENGINE-THIRD-PARTY.md": "800a43d7ad5ee1dda60375078c719198069477e4f276b4b389f3418d614b4050",
+    "ENGINE-THIRD-PARTY.md": "b2b01e5a0304b255525441adf61fdc25539c64363864e614314581868fdaf999",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "64605770108113986fd1bf34ef831f25aa2baac8b81e788b6a49cfb621db713c",
-    "manifest.json": "56522e76c418086f88ac9469fefd56e356987db42b09e10ff2733d3e7ed5a719",
+    "README.md": "a1f5b58642c8e24b831e8087a77fd410229a825557adffb55c77bad73131367e",
+    "manifest.json": "4a8f9c23c8c9c13a7f9986895b672b3370d331379462efb61517585f2d95e1aa",
     "media/scan-in-a-note-light.gif": "334f61aa30289849ee5f9eb56929b08eb3820260565084409283ba418a1e5814",
     "media/scan-in-a-note.gif": "7ee5955ba04d9fb857e5c22685f1e3ae3371f598d47438258dc9b2b3daa1d2e4",
-    "package-lock.json": "1177937aefb8415d32650077a8e9c3817d6a265cfd658142a98a1fe71fcac429",
-    "package.json": "d388a9d2f9d694f26cb8f18ca49b96e8a5f259db0fe6bacdd3d06f66725ff2b7",
+    "package-lock.json": "21919b5260a6b990c003bf1552451ae60ebeda7177e134865a9a4b78e2b02f31",
+    "package.json": "582c5b4f5eff89254f2939c0c3e0841223b11b3c633723fecbf6127deae41c81",
     "scripts/build.mjs": "6290245dda86698774908198c9a6d32cf07cc7d893458dec2f5eb1b3550c3ecc",
     "src/format.ts": "d585aabddeadd6e2e7db0e4b4e1f21b7daa48d289720ff397a7a4ae39d250f95",
     "src/images.ts": "57b24f0ee3a6699ce4551121ab2c2f675651bf29fb85af8311fc5d426eb332fb",
@@ -41,6 +41,6 @@
     "test/plugin.test.mjs": "a13d78f0eeba3a90e7cede05b00740492dc6daf57d94c77050c1a023231ac758",
     "test/release.test.mjs": "b51ab145917ad3280a3152de69fd3d6f3dc9c2e67fe7618131304a82aebff374",
     "tsconfig.json": "60fa3f53369435f9242133944766bac04e6ca4a8ea7e3f31d5af3ebb36722a62",
-    "versions.json": "914318b5dd73337245885f94ecc83e0d5ab545d5d84b0844e650a276fe0a4ebb"
+    "versions.json": "af916a76e19abeffcdc1e0434b3c07a6fb6cdebae5687d96c6d9395d5782147f"
   }
 }
